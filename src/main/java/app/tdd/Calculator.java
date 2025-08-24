@@ -20,6 +20,18 @@ public int divide(int a,int b){
     return result;
 
 }
+public String add(String input){
+
+    String result =input.replace ("," , "+");
+    return result;
+}
+public int addarray(int [] numbers){
+    int sum = 0;
+    for (int n : numbers){
+        sum+=n;
+    }
+        return sum;
+    }
 
 
 }

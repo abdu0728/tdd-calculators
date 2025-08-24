@@ -50,6 +50,19 @@ assertEquals(actually,expected);
     int expected = a/b;
     assertEquals(actually,expected);
 }
+@Test
+        public void add (){
+        String num = "1,2,3";
+        String actually = c.add(num);
+        String expected ="1+2+3";
+        assertEquals(expected,actually);
+}
+@Test
+    public void arrayofnum(){
+    int [] nums = {1,2,3};
+    int actual = c.addarray(nums);
+    int expected = 6;
+    assertEquals(expected,actual);
 
-
+}
 }
